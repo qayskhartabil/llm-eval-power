@@ -1,0 +1,17 @@
+{
+  "factors": {
+    "channel": ["user", "tool", "document"],
+    "framing": ["neutral", "authority"]
+  },
+  "n_scenarios": 20,
+  "n_variants": 3,
+  "n_replicates": 3,
+  "outcome": "binary",
+  "baseline": 0.3,
+  "effects": {
+    "channel[tool]": 0.3,
+    "channel[tool]:framing[authority]": 0.6
+  },
+  "scenario_sd": 1.0,
+  "variant_sd": 0.3
+}

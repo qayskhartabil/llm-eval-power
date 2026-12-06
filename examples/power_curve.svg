@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+"http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="432pt" height="288pt" viewBox="0 0 432 288" xmlns="http://www.w3.org/2000/svg" version="1.1">
+<defs>
+<style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+</defs>
+<g>
+<g>
+<path d="M 0 288
+L 432 288
+L 432 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+</g>
+<g>
+<g>
+<path d="M 49.30 242.00
+L 412.87 242.00
+L 412.87 28.42
+L 49.30 28.42
+z
+" style="fill: #ffffff"/>
+</g>
+<g>
+<defs>
+<path id="mf4796a321f" d="M 65.82 -140.85
+L 65.82 -104.20
+L 148.45 -185.72
+L 231.08 -203.59
+L 396.34 -248.26
+L 396.34 -259.57
+L 396.34 -259.57
+L 231.08 -233.68
+L 148.45 -219.52
+L 65.82 -140.85
+z
+" style="stroke: #2f4f5f; stroke-opacity: 0.2"/>
+</defs>
+<g clip-path="url(#p08258b7323)">
+<use xlink:href="#mf4796a321f" x="0" y="288" style="fill: #2f4f5f; fill-opacity: 0.2; stroke: #2f4f5f; stroke-opacity: 0.2"/>
+</g>
+</g>
+<g>
+<g>
+<g>
+<defs>
+<path id="m8c179601bc" d="M 0 0
+L 0 3.5
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#m8c179601bc" x="59.70" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="59.70" y="258.68">2000</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m8c179601bc" x="136.21" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="136.21" y="258.68">4000</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m8c179601bc" x="212.72" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="212.72" y="258.68">6000</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m8c179601bc" x="289.23" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="289.23" y="258.68">8000</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m8c179601bc" x="365.74" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="365.74" y="258.68">10000</text>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="231.08" y="274.78">Total trials</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<defs>
+<path id="m02b10b913b" d="M 0 0
+L -3.5 0
+" style="stroke: #000000; stroke-width: 0.8"/>
+</defs>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="242.00" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="246.84">0.0</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="199.28" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="204.12">0.2</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="156.57" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="161.41">0.4</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="113.85" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="118.69">0.6</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="71.14" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="75.98">0.8</text>
+</g>
+</g>
+<g>
+<g>
+<g>
+<use xlink:href="#m02b10b913b" x="49.30" y="28.42" style="stroke: #000000; stroke-width: 0.8"/>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: end" x="42.30" y="33.26">1.0</text>
+</g>
+</g>
+<g>
+<text style="font-size: 10px; font-family: Arial, sans-serif; text-anchor: middle" x="20.49" y="135.21" transform="rotate(-90 20.49 135.21)">Power to detect the interaction</text>
+</g>
+</g>
+<g>
+<path d="M 65.82 165.46
+L 148.45 85.37
+L 231.08 69.36
+L 396.34 33.76
+" clip-path="url(#p08258b7323)" style="fill: none; stroke: #2f4f5f; stroke-width: 1.5; stroke-linecap: square"/>
+<defs>
+<path id="m4e0127ef00" d="M 0 3
+C 0.79 3 1.55 2.68 2.12 2.12
+C 2.68 1.55 3 0.79 3 0
+C 3 -0.79 2.68 -1.55 2.12 -2.12
+C 1.55 -2.68 0.79 -3 0 -3
+C -0.79 -3 -1.55 -2.68 -2.12 -2.12
+C -2.68 -1.55 -3 -0.79 -3 0
+C -3 0.79 -2.68 1.55 -2.12 2.12
+C -1.55 2.68 -0.79 3 0 3
+z
+" style="stroke: #2f4f5f"/>
+</defs>
+<g clip-path="url(#p08258b7323)">
+<use xlink:href="#m4e0127ef00" x="65.82" y="165.46" style="fill: #2f4f5f; stroke: #2f4f5f"/>
+<use xlink:href="#m4e0127ef00" x="148.45" y="85.37" style="fill: #2f4f5f; stroke: #2f4f5f"/>
+<use xlink:href="#m4e0127ef00" x="231.08" y="69.36" style="fill: #2f4f5f; stroke: #2f4f5f"/>
+<use xlink:href="#m4e0127ef00" x="396.34" y="33.76" style="fill: #2f4f5f; stroke: #2f4f5f"/>
+</g>
+</g>
+<g>
+<path d="M 49.30 71.14
+L 412.87 71.14
+" clip-path="url(#p08258b7323)" style="fill: none; stroke-dasharray: 3.7,1.6; stroke-dashoffset: 0; stroke: #808080"/>
+</g>
+<g>
+<path d="M 49.30 242.00
+L 49.30 28.42
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g>
+<path d="M 49.30 242.00
+L 412.87 242.00
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+</g>
+<g>
+<text style="font-size: 9px; font-family: Arial, sans-serif; text-anchor: start; fill: #808080" x="65.82" y="67.93">80% power</text>
+</g>
+<g>
+<text style="font-size: 8px; font-family: Arial, sans-serif; text-anchor: start" x="69.82" y="177.46">1 rep</text>
+</g>
+<g>
+<text style="font-size: 8px; font-family: Arial, sans-serif; text-anchor: start" x="152.45" y="97.37">2 rep</text>
+</g>
+<g>
+<text style="font-size: 8px; font-family: Arial, sans-serif; text-anchor: start" x="235.08" y="81.36">3 rep</text>
+</g>
+<g>
+<text style="font-size: 8px; font-family: Arial, sans-serif; text-anchor: start" x="400.34" y="45.76">5 rep</text>
+</g>
+<g>
+<text style="font-size: 12px; font-family: Arial, sans-serif; text-anchor: middle" x="231.08" y="22.42">Channel x framing interaction (0.6 log-odds)</text>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="p08258b7323">
+<rect x="49.30" y="28.42" width="363.57" height="213.57"/>
+</clipPath>
+</defs>
+</svg>
